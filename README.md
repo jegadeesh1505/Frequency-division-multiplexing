@@ -98,7 +98,9 @@ end
 
 ### Tabulation:
 
+![WhatsApp Image 2025-12-04 at 3 21 52 PM](https://github.com/user-attachments/assets/b981f8e9-4a1c-4095-8dd9-190befa7d7ee)
 
+![WhatsApp Image 2025-12-04 at 3 21 59 PM](https://github.com/user-attachments/assets/dbdf7073-96af-4334-8be3-1dd433957475)
 
 ---
 
