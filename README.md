@@ -88,7 +88,11 @@ end
 
 ### Output Waveform:
 
+<img width="1763" height="974" alt="Screenshot 2025-12-01 174220" src="https://github.com/user-attachments/assets/8811a2c3-303c-4eeb-9991-dbd160400f60" />
 
+<img width="1787" height="982" alt="Screenshot 2025-12-01 174138" src="https://github.com/user-attachments/assets/008120f4-b377-4d01-9efa-12cc08c9a4d8" />
+
+<img width="1596" height="917" alt="Screenshot 2025-12-01 174157" src="https://github.com/user-attachments/assets/7730dcd6-f1bc-4fa1-8db0-b0121a689d60" />
 
 ---
 
